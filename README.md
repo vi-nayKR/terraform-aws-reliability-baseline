@@ -10,6 +10,8 @@ The repository is safe to validate without AWS credentials. CI uses Terraform's 
 
 No AWS apply/destroy evidence exists yet. Until a real account run is completed and retained, do not claim deployed AWS ownership, live multi-AZ availability, a measured cloud cost, or successful disaster recovery.
 
+Reference validation: [successful run `32759086566`](https://github.com/vi-nayKR/terraform-aws-reliability-baseline/actions/runs/32759086566), commit `6608f45`. It is mocked-provider evidence only.
+
 ## Cost-first invariant
 
 `enable_service` defaults to `false`. The default plan contains:
