@@ -1,0 +1,5 @@
+bucket       = "replace-with-dedicated-terraform-state-bucket"
+key          = "sre-reliability-lab/terraform.tfstate"
+region       = "ap-south-1"
+encrypt      = true
+use_lockfile = true

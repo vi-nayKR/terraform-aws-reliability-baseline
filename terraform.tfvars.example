@@ -1,0 +1,13 @@
+aws_region          = "ap-south-1"
+budget_limit_usd    = 25
+budget_alert_email  = "replace-me@example.com"
+
+# Billable workload resources stay disabled until the budget notification is
+# confirmed and the exact plan/cost has been reviewed.
+enable_service = false
+
+# Required only when enable_service = true:
+# container_image     = "123456789012.dkr.ecr.ap-south-1.amazonaws.com/reliability-demo@sha256:REPLACE_WITH_64_HEX_CHARACTERS"
+# ecr_repository_arn  = "arn:aws:ecr:ap-south-1:123456789012:repository/reliability-demo"
+# certificate_arn     = "arn:aws:acm:ap-south-1:123456789012:certificate/00000000-0000-0000-0000-000000000000"
+# allowed_ipv4_cidrs  = ["203.0.113.10/32"]

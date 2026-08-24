@@ -1,0 +1,20 @@
+compact: true
+quiet: true
+framework:
+  - terraform
+download-external-modules: false
+skip-path:
+  - .terraform
+skip-check:
+  # A destroyable lab cannot safely enable ALB deletion protection by default.
+  - CKV_AWS_150
+  # ALB access logging needs another paid/storage component and is a pre-deploy decision.
+  - CKV_AWS_91
+  # WAF is valuable for a public workload but is deliberately outside this cost-bounded first deployment.
+  - CKV2_AWS_28
+  # Flow Logs have ingestion/storage cost and are explicitly modeled but default off.
+  - CKV2_AWS_11
+  # Fourteen-day lab retention bounds cost and data exposure; long-lived environments need a separate policy.
+  - CKV_AWS_338
+  # Public task IPs are the documented NAT-avoidance choice; the task SG has no public ingress.
+  - CKV_AWS_333
